@@ -1,4 +1,4 @@
-const CACHE_NAME = 'ghayat-alsul-v1';
+const CACHE_NAME = 'my-library-pwa-v2';
 const ASSETS = [
   './',
   './index.html',
